@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hardcore-tara-6d7f4301c4-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: hardcore-tara-6d7f4301c4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
